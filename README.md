@@ -1,2 +1,2 @@
 # Figueroa-Vargas2026
-Code For paper "Alpha oscillations in the temporoparietal junction causally shift  feedback-based social learning computations in strategic negotiation"
+Code For paper "Feedback-based updating during social bargaining is shaped by individual strategy differences and temporoparietal alpha dynamics"
